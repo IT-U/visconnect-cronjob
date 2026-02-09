@@ -1,0 +1,5 @@
+#debug waitFor
+#[{sleep:1},{waitForShow:"#divMsg"},{waitForHide:"#divMsg"}],https://codepen.io/Pennedweb/pen/LYNpoZb
+
+#ping ORCIDs
+[{notIf: "#chart_canvas", waitForShow:"#progressbar"},{waitForHide:"#progressbar"}],https://openknowledgemaps.org/search?type=get&service=orcid&orcid=[ORCID]&limit=200&academic_age_offset=0&enable_h_index=false&enable_teaching_mentorship=true

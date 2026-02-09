@@ -1,0 +1,4 @@
+{
+  "headless": true,
+  "elementLocatingTimeoutInMs": 300000
+}
